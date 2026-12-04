@@ -190,7 +190,7 @@ drishti-docs/
     └── Drishti_Research_Paper.pdf   ← Full research report
 ```
 
-> **Note:** The source code is private. This repository contains documentation, architecture diagrams, research papers, and demo material only.
+> **Codebase:** [View the Drishti source code](https://github.com/ramanyadav9/Drishti-Real-time-Object-Tracking-and-Conversational-AI-for-Intelligent-Video-Surveillance).
 
 ---
 
